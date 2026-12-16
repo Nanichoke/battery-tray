@@ -1,0 +1,12 @@
+[package]
+name = "battery-tray"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+btleplug = "0.13.6"
+hidapi = "2.6.7"
+tokio = { version = "1.54.2", features = ["full"] }
+tray-icon = "0.28.0"
+uuid = "1.29.3"
+winit = "0.30.13"
