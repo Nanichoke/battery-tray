@@ -1,3 +1,6 @@
+<img width="191" height="66" alt="image" src="https://github.com/user-attachments/assets/d62065e5-c71c-401b-bb82-dac5199810ff" />
+
+
 # Battery Tray
 
 Ứng dụng khay hệ thống (system tray) cho Windows, viết bằng Rust. Mỗi thiết bị ngoại vi có một icon riêng cạnh đồng hồ; di chuột lên icon để xem tên thiết bị, mức pin (nếu đọc được) và kiểu kết nối.
